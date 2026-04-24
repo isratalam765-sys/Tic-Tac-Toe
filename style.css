@@ -1,0 +1,61 @@
+body {
+  font-family: Arial;
+  background: #0f0f0f;
+  color: white;
+  text-align: center;
+}
+
+.container {
+  margin-top: 40px;
+}
+
+h1 {
+  color: #00ffcc;
+}
+
+.scoreboard {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 10px;
+  font-size: 18px;
+}
+
+#status {
+  margin: 10px;
+  font-size: 20px;
+  color: gold;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  gap: 6px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.cell {
+  width: 100px;
+  height: 100px;
+  font-size: 2rem;
+  background: #1e1e1e;
+  color: white;
+  border: 2px solid #333;
+  cursor: pointer;
+}
+
+.cell:hover {
+  background: #2b2b2b;
+}
+
+.winner {
+  background: #00ff88 !important;
+  color: black !important;
+}
+
+button {
+  margin: 10px 5px;
+  padding: 10px 15px;
+  cursor: pointer;
+}
